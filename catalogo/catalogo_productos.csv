@@ -1,0 +1,13 @@
+﻿id,name,category,price,sizeCm,material,stock,prepDays,image
+KIM-001,Spider-Man,personajes,13490,20,Hilo chenille,8,5,images/spiderman.jpeg
+KIM-002,Ganso,animales,55990,60,Hilo chenille,2,5,images/ganzo.jpeg
+KIM-003,Michi,animales,7490,10,Hilo chenille,8,5,images/gatitos.jpeg
+KIM-004,Hornet - Hollow Knight,personajes,14490,20,Hilo acrílico,4,5,images/hornet.jpeg
+KIM-005,Mini Demogorgon - Stranger Things,mini,5990,8,Hilo acrílico,8,5,images/demogorgon.jpeg
+KIM-006,Mini Sherk,mini,5990,8,Hilo acrílico,8,5,images/sherk.jpeg
+KIM-007,Caballerito - Hollow Knight,personajes,9990,14,Hilo acrílico,4,5,images/caballerito.jpeg
+KIM-008,My Melody - Hello Kitty,personajes,14990,20,Hilo acrílico,2,5,images/mymelody.jpeg
+KIM-009,Tata - BT21,personajes,19990,25,Hilo chenille,2,5,images/tatabt21.jpeg
+KIM-010,Perro salchicha,animales,25990,30,Hilo chenille,2,5,images/perrosalchicha.jpeg
+KIM-011,Pikachu - Pokémon,personajes,17990,25,Hilo chenille,4,5,images/pikachu.jpeg
+KIM-012,Conejita,animales,25990,30,Hilo chenille,2,5,images/conejita.jpeg

@@ -1,0 +1,217 @@
+{
+  "about": {
+    "data_type": "synthetic",
+    "seed": 42,
+    "supervised_model": "RandomForestClassifier",
+    "supervised_accuracy_test": 0.9611,
+    "unsupervised_model": "KMeans",
+    "kmeans_clusters": 3,
+    "warning": "Datos sintéticos para demostración académica; no representan preferencias reales."
+  },
+  "product_clusters": {
+    "KIM-001": 1,
+    "KIM-002": 2,
+    "KIM-003": 1,
+    "KIM-004": 0,
+    "KIM-005": 0,
+    "KIM-006": 0,
+    "KIM-007": 0,
+    "KIM-008": 0,
+    "KIM-009": 1,
+    "KIM-010": 1,
+    "KIM-011": 1,
+    "KIM-012": 1
+  },
+  "profiles": {
+    "regalo": {
+      "label": "Busco un regalo",
+      "input": {
+        "budget_clp": 30000,
+        "desired_size_cm": 25,
+        "preferred_material": "Hilo chenille"
+      },
+      "predicted_category": "animales",
+      "class_probabilities": {
+        "animales": 0.9959,
+        "mini": 0.0006,
+        "personajes": 0.0035
+      },
+      "selected_cluster": 1,
+      "recommended_product_ids": [
+        "KIM-012",
+        "KIM-010",
+        "KIM-003"
+      ],
+      "method": "Categoría predicha por Random Forest + afinidad de cluster K-Means + ajuste por presupuesto/tamaño/material."
+    },
+    "coleccionista": {
+      "label": "Soy coleccionista",
+      "input": {
+        "budget_clp": 22000,
+        "desired_size_cm": 20,
+        "preferred_material": "Hilo acrílico"
+      },
+      "predicted_category": "personajes",
+      "class_probabilities": {
+        "animales": 0.0017,
+        "mini": 0.0,
+        "personajes": 0.9983
+      },
+      "selected_cluster": 0,
+      "recommended_product_ids": [
+        "KIM-008",
+        "KIM-004",
+        "KIM-007",
+        "KIM-009"
+      ],
+      "method": "Categoría predicha por Random Forest + afinidad de cluster K-Means + ajuste por presupuesto/tamaño/material."
+    }
+  },
+  "finder_profiles": {
+    "animales_under10000": {
+      "selected_category": "animales",
+      "predicted_category": "animales",
+      "selected_cluster": 1,
+      "max_price": 10000,
+      "recommended_product_ids": [
+        "KIM-003"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "animales_10to20": {
+      "selected_category": "animales",
+      "predicted_category": "animales",
+      "selected_cluster": 1,
+      "max_price": 20000,
+      "recommended_product_ids": [
+        "KIM-003"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "animales_over20": {
+      "selected_category": "animales",
+      "predicted_category": "animales",
+      "selected_cluster": 2,
+      "max_price": 60000,
+      "recommended_product_ids": [
+        "KIM-002",
+        "KIM-012",
+        "KIM-010",
+        "KIM-003"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "animales_any": {
+      "selected_category": "animales",
+      "predicted_category": "animales",
+      "selected_cluster": 2,
+      "max_price": 60000,
+      "recommended_product_ids": [
+        "KIM-002",
+        "KIM-012",
+        "KIM-010",
+        "KIM-003"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "personajes_under10000": {
+      "selected_category": "personajes",
+      "predicted_category": "personajes",
+      "selected_cluster": 0,
+      "max_price": 10000,
+      "recommended_product_ids": [
+        "KIM-007"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "personajes_10to20": {
+      "selected_category": "personajes",
+      "predicted_category": "personajes",
+      "selected_cluster": 0,
+      "max_price": 20000,
+      "recommended_product_ids": [
+        "KIM-008",
+        "KIM-004",
+        "KIM-007",
+        "KIM-009",
+        "KIM-011",
+        "KIM-001"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "personajes_over20": {
+      "selected_category": "personajes",
+      "predicted_category": "personajes",
+      "selected_cluster": 2,
+      "max_price": 60000,
+      "recommended_product_ids": [
+        "KIM-008",
+        "KIM-004",
+        "KIM-009",
+        "KIM-011",
+        "KIM-007",
+        "KIM-001"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "personajes_any": {
+      "selected_category": "personajes",
+      "predicted_category": "personajes",
+      "selected_cluster": 2,
+      "max_price": 60000,
+      "recommended_product_ids": [
+        "KIM-008",
+        "KIM-004",
+        "KIM-009",
+        "KIM-011",
+        "KIM-007",
+        "KIM-001"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "mini_under10000": {
+      "selected_category": "mini",
+      "predicted_category": "mini",
+      "selected_cluster": 0,
+      "max_price": 10000,
+      "recommended_product_ids": [
+        "KIM-006",
+        "KIM-005"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "mini_10to20": {
+      "selected_category": "mini",
+      "predicted_category": "mini",
+      "selected_cluster": 0,
+      "max_price": 20000,
+      "recommended_product_ids": [
+        "KIM-006",
+        "KIM-005"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "mini_over20": {
+      "selected_category": "mini",
+      "predicted_category": "mini",
+      "selected_cluster": 0,
+      "max_price": 60000,
+      "recommended_product_ids": [
+        "KIM-006",
+        "KIM-005"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    },
+    "mini_any": {
+      "selected_category": "mini",
+      "predicted_category": "mini",
+      "selected_cluster": 0,
+      "max_price": 60000,
+      "recommended_product_ids": [
+        "KIM-006",
+        "KIM-005"
+      ],
+      "method": "Random Forest (categoría) + K-Means (afinidad de grupo) + restricción de categoría y presupuesto."
+    }
+  }
+}

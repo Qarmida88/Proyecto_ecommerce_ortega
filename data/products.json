@@ -1,0 +1,230 @@
+[
+  {
+    "id": "KIM-001",
+    "name": "Spider-Man",
+    "category": "personajes",
+    "categoryLabel": "Personajes y criaturas famosos",
+    "price": 13490,
+    "sizeCm": 20,
+    "material": "Hilo chenille",
+    "stock": 8,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/spiderman.jpeg",
+    "description": "Amigurumi artesanal tejido en hilo chenille, con traje rojo y azul y detalles inspirados en el universo de los superhéroes. Una pieza llamativa para regalar o coleccionar.",
+    "costAllocation": {
+      "materials": 4047,
+      "labor": 5396,
+      "grossContribution": 4047
+    }
+  },
+  {
+    "id": "KIM-002",
+    "name": "Ganso",
+    "category": "animales",
+    "categoryLabel": "Animales y mascotas",
+    "price": 55990,
+    "sizeCm": 60,
+    "material": "Hilo chenille",
+    "stock": 2,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/ganzo.jpeg",
+    "description": "Ganso de gran formato tejido en hilo chenille, suave al tacto y con pico y patas naranjas. Ideal como compañero decorativo o regalo especial.",
+    "costAllocation": {
+      "materials": 16797,
+      "labor": 22396,
+      "grossContribution": 16797
+    }
+  },
+  {
+    "id": "KIM-003",
+    "name": "Michi",
+    "category": "animales",
+    "categoryLabel": "Animales y mascotas",
+    "price": 7490,
+    "sizeCm": 10,
+    "material": "Hilo chenille",
+    "stock": 8,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/gatitos.jpeg",
+    "description": "Mini gatito de textura aterciopelada, tejido en hilo chenille. Su tamaño compacto lo convierte en un detalle para regalar o acompañar un escritorio.",
+    "costAllocation": {
+      "materials": 2247,
+      "labor": 2996,
+      "grossContribution": 2247
+    }
+  },
+  {
+    "id": "KIM-004",
+    "name": "Hornet - Hollow Knight",
+    "category": "personajes",
+    "categoryLabel": "Personajes y criaturas famosos",
+    "price": 14490,
+    "sizeCm": 20,
+    "material": "Hilo acrílico",
+    "stock": 4,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/hornet.jpeg",
+    "description": "Figura tejida inspirada en Hornet, con capucha rosada y detalles cuidadosamente terminados. Una pieza para quienes disfrutan los personajes de videojuegos.",
+    "costAllocation": {
+      "materials": 4347,
+      "labor": 5796,
+      "grossContribution": 4347
+    }
+  },
+  {
+    "id": "KIM-005",
+    "name": "Mini Demogorgon - Stranger Things",
+    "category": "mini",
+    "categoryLabel": "Mini amigurumis y llaveros",
+    "price": 5990,
+    "sizeCm": 8,
+    "material": "Hilo acrílico",
+    "stock": 8,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/demogorgon.jpeg",
+    "description": "Versión mini tejida inspirada en una criatura de ciencia ficción, de aproximadamente 8 cm. Un pequeño detalle para amantes de las series y criaturas fantásticas.",
+    "costAllocation": {
+      "materials": 1797,
+      "labor": 2396,
+      "grossContribution": 1797
+    }
+  },
+  {
+    "id": "KIM-006",
+    "name": "Mini Sherk",
+    "category": "mini",
+    "categoryLabel": "Mini amigurumis y llaveros",
+    "price": 5990,
+    "sizeCm": 8,
+    "material": "Hilo acrílico",
+    "stock": 8,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/sherk.jpeg",
+    "description": "Mini figura verde tejida, de 8 cm aproximadamente. Su formato compacto es ideal para regalar o sumar a una colección de personajes.",
+    "costAllocation": {
+      "materials": 1797,
+      "labor": 2396,
+      "grossContribution": 1797
+    }
+  },
+  {
+    "id": "KIM-007",
+    "name": "Caballerito - Hollow Knight",
+    "category": "personajes",
+    "categoryLabel": "Personajes y criaturas famosos",
+    "price": 9990,
+    "sizeCm": 14,
+    "material": "Hilo acrílico",
+    "stock": 4,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/caballerito.jpeg",
+    "description": "Pequeño caballero tejido a crochet, con cabeza blanca, cuernos y cuerpo gris. Una figura compacta inspirada en el universo de los videojuegos.",
+    "costAllocation": {
+      "materials": 2997,
+      "labor": 3996,
+      "grossContribution": 2997
+    }
+  },
+  {
+    "id": "KIM-008",
+    "name": "My Melody - Hello Kitty",
+    "category": "personajes",
+    "categoryLabel": "Personajes y criaturas famosos",
+    "price": 14990,
+    "sizeCm": 20,
+    "material": "Hilo acrílico",
+    "stock": 2,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/mymelody.jpeg",
+    "description": "Amigurumi de tonos rosados y crema, con capucha y detalles delicados. Una figura artesanal inspirada en personajes de estética kawaii.",
+    "costAllocation": {
+      "materials": 4497,
+      "labor": 5996,
+      "grossContribution": 4497
+    }
+  },
+  {
+    "id": "KIM-009",
+    "name": "Tata - BT21",
+    "category": "personajes",
+    "categoryLabel": "Personajes y criaturas famosos",
+    "price": 19990,
+    "sizeCm": 25,
+    "material": "Hilo chenille",
+    "stock": 2,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/tatabt21.jpeg",
+    "description": "Figura roja y azul tejida en hilo chenille, de 25 cm aproximadamente. Una opción para fans de los personajes y coleccionables pop.",
+    "costAllocation": {
+      "materials": 5997,
+      "labor": 7996,
+      "grossContribution": 5997
+    }
+  },
+  {
+    "id": "KIM-010",
+    "name": "Perro salchicha",
+    "category": "animales",
+    "categoryLabel": "Animales y mascotas",
+    "price": 25990,
+    "sizeCm": 30,
+    "material": "Hilo chenille",
+    "stock": 2,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/perrosalchicha.jpeg",
+    "description": "Perrito salchicha tejido en chenille, con cuerpo alargado, orejas caídas y detalles en tonos café y crema. Un regalo especial para amantes de los animales.",
+    "costAllocation": {
+      "materials": 7797,
+      "labor": 10396,
+      "grossContribution": 7797
+    }
+  },
+  {
+    "id": "KIM-011",
+    "name": "Pikachu - Pokémon",
+    "category": "personajes",
+    "categoryLabel": "Personajes y criaturas famosos",
+    "price": 17990,
+    "sizeCm": 25,
+    "material": "Hilo chenille",
+    "stock": 4,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/pikachu.jpeg",
+    "description": "Figura amarilla tejida en hilo chenille, con orejas largas y mejillas rojas. Una pieza artesanal inspirada en el mundo de los videojuegos y la animación.",
+    "costAllocation": {
+      "materials": 5397,
+      "labor": 7196,
+      "grossContribution": 5397
+    }
+  },
+  {
+    "id": "KIM-012",
+    "name": "Conejita",
+    "category": "animales",
+    "categoryLabel": "Animales y mascotas",
+    "price": 25990,
+    "sizeCm": 30,
+    "material": "Hilo chenille",
+    "stock": 2,
+    "prepDays": 5,
+    "personalization": false,
+    "image": "images/conejita.jpeg",
+    "description": "Conejita de 30 cm en hilo chenille, con vestido y accesorios en tonos rosados. Una creación delicada para regalar en ocasiones especiales.",
+    "costAllocation": {
+      "materials": 7797,
+      "labor": 10396,
+      "grossContribution": 7797
+    }
+  }
+]

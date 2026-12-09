@@ -1,0 +1,11 @@
+index.html — tienda principal
+assets/ — CSS y JavaScript
+images/ — logo, productos y certificado de adopción
+marketing/ — piezas de campaña
+data/ — catálogo y recomendaciones consumidos por el sitio
+catalogo/ — exportaciones CSV y JSON
+modelos/ — script, notebook y datos sintéticos
+salidas/ — salida de recomendaciones
+politicas.html — entregas, cambios, privacidad y propiedad intelectual
+validacion.html — registro de pruebas A/B y cuestionario TAM/UTAUT
+LEEME.md — ejecución y publicación en GitHub Pages
